@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emails>
+    <mail>
+    <!-- sender, recipient, subject and message body.-->
+        <sender>Karol</sender>
+        <recipient>Krystian</recipient>
+        <subject>Kolos z matmy</subject>
+        <message_body>Nie zdamy:3</message_body>
+    </mail>
+</emails>

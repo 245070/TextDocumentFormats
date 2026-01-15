@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transports>
+    <mean>
+        <name>Car</name>
+        <speed unit="mph">100</speed>
+        <price currency="USD">10</price>
+        <color>Red</color>
+    </mean>
+    <mean>
+        <name>Bus</name>
+        <speed unit="mph">60</speed>
+        <price currency="USD">8</price>
+        <color>Yellow</color>
+    </mean>
+    <mean>
+        <name>Bike</name>
+        <speed unit="mph">20</speed>
+        <price currency="USD">0</price>
+        <color>Black</color>
+    </mean>
+</transports>
